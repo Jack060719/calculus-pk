@@ -2,7 +2,7 @@
 
 用選擇題練習大一微積分的網頁小遊戲。可以自己練，也可以和朋友即時對戰或互相挑戰，系統會記下錯題並找出最常錯的觀念。
 
-線上版：<https://jack060719.github.io/calculus-visual/>
+線上版：<https://jack060719.github.io/calculus-pk/>
 
 ## 主要功能
 
